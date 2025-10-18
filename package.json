@@ -1,8 +1,8 @@
 {
-  "name": "nestjs-template",
+  "name": "well-flex-pro-backend",
   "version": "0.0.1",
-  "description": "A Nestjs basic starter template",
-  "author": "Sumit Verma @vraj-verma",
+  "description": "“Well” for wellness; “Flex” for fitness; “Pro” for professional-grade software.",
+  "author": "Sumit Verma @vraj-verma Hemant Singh @hemant140",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {
