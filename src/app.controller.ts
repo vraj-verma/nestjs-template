@@ -7,6 +7,6 @@ export class AppController {
 
   @Get()
   getHello(): string {
-    return `Service Up & Running...!`
+    return `Service Up & Running....!`
   }
 }
